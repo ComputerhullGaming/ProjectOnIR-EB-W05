@@ -1,4 +1,4 @@
-# ProjectonIR-EB-W05
+# ProjectOnIR-EB-W05
 A quick way to control your Epson EB-W05 projector using an Arduino UNO and an IR diode. Might potentially work with some other model that uses the same Epson 2181788 remote.
 I do not claim any ownership to this project's code and IR mapping resources. Both of those tasks were done using AI, The project's code is based on a sample file that has been changed and adapted using ChatGPT to match what I required. The IR codes are searched and gathered from internet using Google Gemini. Therefore sadly can not quote the sources as I have no idea where those came from.
 
